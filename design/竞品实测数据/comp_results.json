@@ -1,0 +1,560 @@
+[
+  {
+    "id": "611552",
+    "name": "箱子跟我走",
+    "url": "https://37p1aeqaqn6v5hirmjf.traesite.cn/",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpStatus": 200,
+    "loadMs": 626,
+    "title": "箱子跟我走",
+    "viewportMeta": true,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "canvases": [
+      {
+        "w": 780,
+        "h": 1688,
+        "cw": 390,
+        "ch": 844
+      }
+    ],
+    "bodyText": "",
+    "resources": 4,
+    "transferKB": 61,
+    "encodedKB": 60,
+    "domNodes": 14,
+    "clicked": "center",
+    "rafPerSec": 241
+  },
+  {
+    "id": "613053",
+    "name": "字灵大战墨僵",
+    "url": "https://37pqendh4iycuz6722j.traesite.cn/",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 429 ()",
+      "Failed to load resource: the server responded with a status of 429 ()",
+      "Failed to load resource: the server responded with a status of 429 ()",
+      "Failed to load resource: the server responded with a status of 429 ()",
+      "Failed to load resource: the server responded with a status of 429 ()"
+    ],
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpStatus": 200,
+    "loadMs": 2463,
+    "title": "Cocos Creator | ziling-journey",
+    "viewportMeta": true,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "canvases": [
+      {
+        "w": 1688,
+        "h": 780,
+        "cw": 844,
+        "ch": 390
+      }
+    ],
+    "bodyText": "",
+    "resources": 21,
+    "transferKB": 1566,
+    "encodedKB": 1560,
+    "domNodes": 26,
+    "clicked": "center",
+    "rafPerSec": 237
+  },
+  {
+    "id": "611913",
+    "name": "史上雕花",
+    "url": "https://37mttuk34g6zv7j0dbh.traesite.cn",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 404 ()"
+    ],
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpStatus": 200,
+    "loadMs": 2690,
+    "title": "史上雕花 · 浏览器预览",
+    "viewportMeta": true,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "canvases": [
+      {
+        "w": 780,
+        "h": 1688,
+        "cw": 390,
+        "ch": 844
+      }
+    ],
+    "bodyText": "",
+    "resources": 13,
+    "transferKB": 665,
+    "encodedKB": 662,
+    "domNodes": 9,
+    "clicked": "center",
+    "rafPerSec": 239
+  },
+  {
+    "id": "610369",
+    "name": "收好我们的家",
+    "url": "https://37o1beto74uolawz36y.traesite.cn/",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpStatus": 200,
+    "loadMs": 404,
+    "title": "收好我们的家",
+    "viewportMeta": true,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "canvases": [
+      {
+        "w": 780,
+        "h": 1688,
+        "cw": 390,
+        "ch": 844
+      }
+    ],
+    "bodyText": "",
+    "resources": 1,
+    "transferKB": 80,
+    "encodedKB": 80,
+    "domNodes": 11,
+    "clicked": "center",
+    "rafPerSec": 241
+  },
+  {
+    "id": "612312",
+    "name": "时空之钥",
+    "url": "https://37ph6bung1jxxkzti7i.traesite.cn/",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 ()"
+    ],
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpStatus": 200,
+    "loadMs": 232,
+    "title": "时空之钥之弦外有数 · 网页试玩",
+    "viewportMeta": true,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "canvases": [
+      {
+        "w": 780,
+        "h": 1688,
+        "cw": 390,
+        "ch": 844
+      }
+    ],
+    "bodyText": "",
+    "resources": 13,
+    "transferKB": 1693,
+    "encodedKB": 1689,
+    "domNodes": 16,
+    "clicked": "center",
+    "rafPerSec": 241
+  },
+  {
+    "id": "606922",
+    "name": "大唐驿馆",
+    "url": "https://37mem6qsxe0hdvwp34r.traesite.cn",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 404 ()"
+    ],
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpStatus": 200,
+    "loadMs": 1047,
+    "title": "大唐驿馆 · 网页版预览",
+    "viewportMeta": true,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "canvases": [
+      {
+        "w": 780,
+        "h": 1688,
+        "cw": 390,
+        "ch": 844
+      }
+    ],
+    "bodyText": "",
+    "resources": 7,
+    "transferKB": 1474,
+    "encodedKB": 1474,
+    "domNodes": 10,
+    "clicked": "center",
+    "rafPerSec": 241
+  },
+  {
+    "id": "606021",
+    "name": "时序残响",
+    "url": "https://37m7juvdvufm161v022.traesite.cn/play/",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpStatus": 200,
+    "loadMs": 1029,
+    "title": "时序残响 · 时间回溯生存",
+    "viewportMeta": true,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "canvases": [
+      {
+        "w": 780,
+        "h": 1688,
+        "cw": 390,
+        "ch": 844
+      }
+    ],
+    "bodyText": "",
+    "resources": 3,
+    "transferKB": 380,
+    "encodedKB": 379,
+    "domNodes": 17,
+    "clicked": "center",
+    "rafPerSec": 225
+  },
+  {
+    "id": "612430",
+    "name": "达阵Flag",
+    "url": "https://37piyn7e5h1kxqf92tb.traesite.cn/",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 404 ()"
+    ],
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpStatus": 200,
+    "loadMs": 1386,
+    "title": "达阵 Flag · 腰旗橄榄球卡牌对决",
+    "viewportMeta": true,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "canvases": [
+      {
+        "w": 780,
+        "h": 1688,
+        "cw": 390,
+        "ch": 844
+      }
+    ],
+    "bodyText": "",
+    "resources": 43,
+    "transferKB": 3652,
+    "encodedKB": 3639,
+    "domNodes": 21,
+    "clicked": "center",
+    "rafPerSec": 241
+  },
+  {
+    "id": "606464",
+    "name": "颜色跃迁",
+    "url": "https://37mhk55xcas1d2okvg7.traesite.cn",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 ()"
+    ],
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpStatus": 200,
+    "loadMs": 291,
+    "title": "颜色跃迁 Color Leap",
+    "viewportMeta": true,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "canvases": [
+      {
+        "w": 780,
+        "h": 1688,
+        "cw": 390,
+        "ch": 844
+      }
+    ],
+    "bodyText": "点按屏幕切换颜色 · 穿过同色闸门",
+    "resources": 2,
+    "transferKB": 27,
+    "encodedKB": 26,
+    "domNodes": 13,
+    "clicked": "center",
+    "rafPerSec": 241
+  },
+  {
+    "id": "611885",
+    "name": "拼完才知道",
+    "url": "https://37p5kusj4zcchybd59r.traesite.cn/",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 ()"
+    ],
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpStatus": 200,
+    "loadMs": 235,
+    "title": "拼完才知道 · 抖音小游戏",
+    "viewportMeta": true,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "canvases": [
+      {
+        "w": 780,
+        "h": 1688,
+        "cw": 390,
+        "ch": 844
+      }
+    ],
+    "bodyText": "拖拽连填 · 三种颜色拼完揭晓",
+    "resources": 1,
+    "transferKB": 2,
+    "encodedKB": 2,
+    "domNodes": 13,
+    "clicked": "center",
+    "rafPerSec": 241
+  },
+  {
+    "id": "610751",
+    "name": "小猫捞鱼",
+    "url": "https://37nplji66lyyyjiqkv0.traesite.cn",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 404 ()"
+    ],
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpStatus": 200,
+    "loadMs": 1335,
+    "title": "小猫捞鱼 · 宠物版",
+    "viewportMeta": true,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "canvases": [
+      {
+        "w": 780,
+        "h": 1688,
+        "cw": 390,
+        "ch": 844
+      }
+    ],
+    "bodyText": "",
+    "resources": 3,
+    "transferKB": 563,
+    "encodedKB": 562,
+    "domNodes": 10,
+    "clicked": "center",
+    "rafPerSec": 241
+  },
+  {
+    "id": "611282",
+    "name": "爪爪网球",
+    "url": "https://37ly0zep5ac942onkt1.traesite.cn",
+    "consoleErrors": [
+      "Access to CSS stylesheet at 'https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,700;1,700&family=Fredoka:wght@600;700&display=swap' from origin 'https://37ly0zep5ac942onkt1.traesite.cn' has been blocked by CORS policy: Permission was denied for this request to access the `loopback` ad",
+      "Failed to load resource: net::ERR_FAILED"
+    ],
+    "pageErrors": [],
+    "failedRequests": [
+      "https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,700;1,700&family=Fredoka:wght@600;700&display=swap :: net::ERR_FAILED"
+    ],
+    "httpStatus": 200,
+    "loadMs": 1926,
+    "title": "Grand Slam Tennis · 3D 网球大满贯",
+    "viewportMeta": true,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "canvases": [
+      {
+        "w": 585,
+        "h": 1266,
+        "cw": 390,
+        "ch": 844
+      },
+      {
+        "w": 128,
+        "h": 128,
+        "cw": 52,
+        "ch": 52
+      }
+    ],
+    "bodyText": "TENNIS TRAINER 网球新秀 30 总评分 $ 300 100 徽章 0/4 快速自由对战 跳过探索，直接开球 WORLD TOUR 网球世界冒险地图 从阳光学院出发，走过雾谷、樱川与爱琴海崖，挑战各地道馆并收集徽章。 STAGE 00 阳光学院球场 SUNSHINE ACADEMY 每一段传奇，都从一片被阳光晒热的硬地开始。 道馆 0/2 前往该区域 STAGE 01 推荐直达 ★ 雾谷极光村 AURORA MIST VALLEY 雪杉林深处，极光垂落在北坡球场之上。 道馆 0/4 前往该区域 STAGE 02 樱川温泉乡 SAKURAGAWA ONSEN 木桥跨过谷溪，旅馆檐下藏",
+    "resources": 4,
+    "transferKB": 1070,
+    "encodedKB": 1069,
+    "domNodes": 259,
+    "clicked": "center",
+    "rafPerSec": 241
+  },
+  {
+    "id": "606753",
+    "name": "合个小目标",
+    "url": "https://37mucpurp88z51971tw.traesite.cn/",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 ()"
+    ],
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpStatus": 200,
+    "loadMs": 586,
+    "title": "合个小目标 · 先赚它一个亿",
+    "viewportMeta": true,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "canvases": [
+      {
+        "w": 778,
+        "h": 1688,
+        "cw": 389,
+        "ch": 844
+      }
+    ],
+    "bodyText": "",
+    "resources": 3,
+    "transferKB": 46,
+    "encodedKB": 45,
+    "domNodes": 13,
+    "clicked": "center",
+    "rafPerSec": 241
+  },
+  {
+    "id": "609527",
+    "name": "虾塘深处",
+    "url": "https://37mwwhf4xmm1hb0sdme.traesite.cn",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpStatus": 200,
+    "loadMs": 806,
+    "title": "虾塘深处 · 养虾合成与3v3回合战",
+    "viewportMeta": true,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "canvases": [
+      {
+        "w": 780,
+        "h": 1688,
+        "cw": 390,
+        "ch": 844
+      }
+    ],
+    "bodyText": "",
+    "resources": 6,
+    "transferKB": 158,
+    "encodedKB": 156,
+    "domNodes": 19,
+    "clicked": "center",
+    "rafPerSec": 241
+  },
+  {
+    "id": "606722",
+    "name": "动起来懒惰怪",
+    "url": "https://37mtftx0hz05mkc0gp0.traesite.cn/",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpStatus": 200,
+    "loadMs": 838,
+    "title": "动起来！懒惰怪",
+    "viewportMeta": true,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "canvases": [
+      {
+        "w": 1080,
+        "h": 1920,
+        "cw": 390,
+        "ch": 693
+      }
+    ],
+    "bodyText": "01 敢动 先动一下 02 不用标准 按你的速度 03 我也能开始 毕业课 自主跟练 真实动作 实验 安静跟拍 站立 低冲击 坐姿 听着节拍真的做动作，做完点“完成本组”。没传感器也能玩 开始第 1 课 · 敢动 声音：开 语音：开 动效：标准 动作检测 真实动作模式只估计深蹲与踏步次数，不评价姿势。坐姿和低冲击模式使用引导计数。疼痛、头晕或气短时立即停止。",
+    "resources": 18,
+    "transferKB": 146,
+    "encodedKB": 147,
+    "domNodes": 75,
+    "clicked": "center",
+    "rafPerSec": 241
+  },
+  {
+    "id": "615130",
+    "name": "合成大年货",
+    "url": "https://muse.ai/s/he-cheng-da-nian-huo-xaxd6zgqxnwxhhxe/UP2sGzKErqjCbdDmBqvgS6lxqeafcsoSxZnMe-rX1sk",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpStatus": 200,
+    "loadMs": 10732,
+    "title": "合成大年货",
+    "viewportMeta": true,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "canvases": [],
+    "bodyText": "合成大年货 内容由用户生成，未经过验证。 注册",
+    "resources": 59,
+    "transferKB": 966,
+    "encodedKB": 948,
+    "domNodes": 126,
+    "clicked": "center",
+    "rafPerSec": 242
+  },
+  {
+    "id": "LOCAL",
+    "name": "折光小岛(对照)",
+    "url": "file:///C:/Users/Doro/APP/repository/Douyin-MiniGame/zheguang-isle/dist-h5/index.html",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpStatus": 200,
+    "loadMs": 126,
+    "title": "折光小岛 · 抖音小游戏（H5 体验版）",
+    "viewportMeta": true,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 844,
+    "canvases": [
+      {
+        "w": 780,
+        "h": 1688,
+        "cw": 390,
+        "ch": 844
+      }
+    ],
+    "bodyText": "",
+    "resources": 0,
+    "transferKB": 0,
+    "encodedKB": 0,
+    "domNodes": 11,
+    "clicked": "center",
+    "rafPerSec": 241
+  }
+]

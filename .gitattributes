@@ -1,0 +1,2 @@
+# 文本统一 LF 入库与检出，避免 Windows core.autocrlf 改变单文件 H5 的字节与哈希
+* text=auto eol=lf
