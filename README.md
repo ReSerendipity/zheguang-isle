@@ -5,12 +5,12 @@
 > 恢复开发时，由仓库所有者解除归档（unarchive），更新本声明，并同步修改治理台账中的 `lifecycle`。
 > 治理口径见 [ReSerendipity/.github 治理规范 §15.7](https://github.com/ReSerendipity/.github/blob/main/governance/REPOSITORY_GUIDELINES.md)。
 
-# 折光小岛（zheguang-isle）5.1
+# 折光小岛（Zheguang-Isle）5.1
 
 一款「旋转镜子、折光点亮光晶」的竖屏益智小游戏 **5.1**，**同源代码双端**：
 抖音小游戏（原生 Canvas，无引擎依赖）+ 单文件 H5（`dist-h5/index.html`，可直接双击在浏览器里玩）。
 
-> 仓库位置：`C:\Users\Doro\APP\repository\Douyin-MiniGame\zheguang-isle`
+> 仓库位置：`C:\Users\Doro\APP\repository\Douyin-MiniGame\Zheguang-Isle`
 > 配套投稿材料见 `deliverables/`，设计文档见 `design/立项与玩法设计.md`。
 > **5.1（六章专属场景插画）**：补齐 5.0 唯一明确未做的视觉项。① **HUD 章徽**：主线六章与月潮模式顶部新增圆形玻璃章徽（发光底盘 + 双环 + 顶部菱形），内含七套微场景——微光灯塔双光束 / 镜廊双镜折光 / 星海星座星潮 / 星门双环光桥 / 光谱棱镜 RGB / 群岛六岛灯火满月 / 月潮环月四相；月潮徽章缩为 r18 并右移避让长副标题。② **棋盘上方场景带**：`hudBottom → boardY` 间距 ≥42px 时绘制六章专属动态场景（上限 88px；390×844 主线 81px、月潮 92px）：第一章灯塔小岛旋转光束/帆船/海鸥；第二章五面拱顶立镜纵深/浮游碎镜；第三章星座连线/星潮/浮游星母；第四章双环石柱/光桥流光/倒影；第五章棱镜白光分 RGB 三色潮汐/晶石；第六章满月+六岛灯塔灯链；月潮模式大满月+四相弧+三层潮汐。③ **响应式与可访问性**：375×667 主线间距 9px 不足阈值，自动只显示章徽、不挤压棋盘；高对比模式场景整体透明度 0.6；每日/每周/星辉模式不绘制章徽与场景带。验证：`node test/logic.test.js` 全过、`node test/tide.test.js` 14 关/260 断言、`v51_checks.mjs` 11/11、`v50_checks.mjs` 90/90、`v50b_checks.mjs` 14/14、`v43_checks.mjs` 47/47、`h5_e2e_v43.mjs` E2E ALL PASSED、`v43_small.mjs` SMALL PASSED，errors 均为 0；H5 **370,114 字节 / 361.4 KB**，SHA-256 `02EB6E6A1383D675AA8A266E7FBF90E02C680ABDDADE0505CCC5E8625181A04D`；5.1 截图 12 张归档 `deliverables/02_截图/5.1/`，详见 `deliverables/5.1更新说明与验收报告.md`。**已通过 TRAE「我的站点」部署上线 5.1**（部署 ID `dep_6b274caef8b836008ca527c5`，succeeded；线上 HTTP 200 / 370,114 字节 / SHA-256 与本地一致，站点 `https://37qpcfy3h9c33ifqyix.traesite.cn/`）。**1A 与抖音作品均已由用户人工审核并手动发布**：1A 社区帖 https://forum.trae.cn/t/topic/615495/1；抖音作品「vibecoding 小游戏大赏｜折光小岛5.1」2026-12-20 16:13 发布，作品 ID `7721296381998009619`，公开短链 `https://v.douyin.com/wflmrfFukqo/`。**1B 提报表单已预填至第 10 项并附 5 张 TRAE 开发截图**（第 2 项社区帖链接、第 9 项 `欧柚芷（抖音号：ReSerendipity__）`、第 10 项抖音短链均已填），第 11 项联系方式与第 12 项提交确认待用户本人确认后手动提交，助手未点击发布或提交；云存档与在线排行榜按用户决定搁置；未重录视频、未重跑模拟器。
 > **5.0（月潮回廊 + 世界叙事，历史）**：① **原创月相机制「月潮」**：月潮镜 C/D 不可点击、每走一步自动翻面（奇数相位取反）；望月门 M 仅满月（步数 mod 4 = 2）开启、弦月门 N 仅上弦/下弦开启，关闭挡光、开启透光；提示改走「普通镜组合 × 月相」BFS，撤销/重来月相回退。② **14 关「月潮回廊」专家模式**（T1–T14，par 4–10、总 par 103，7×9 五关 + 9×11 九关），独立入口/主题/存档 `progress.tide.best`/月相 HUD/「月潮点亮！」结算，全部唯一最优且月潮镜/月门参与最优光路。③ **世界叙事**：六章首次通关弹出章节尾声卡（1–5 章）；标题左上新增「记」入口「灯塔手记」7 页（序页常开，六章各一页，点亮该章任意一关解锁）。④ **视觉**：标题 5 枚等宽胶囊 + 手记角标按钮；月潮镜淡紫虚线环/月牙徽/自动翻面弧箭；月门双柱拱门/月亮徽/开闭双态发光；月潮回廊 2×7 玻璃卡面板。**未做**：六章专属场景插画（后续项）；云存档/在线排行榜按用户决定搁置；未重录视频/未重跑模拟器。验证：`node test/logic.test.js` 全部通过；`node test/tide.test.js` 14 关 / 260 断言通过；H5 `v50_checks.mjs` 90/90、`v50b_checks.mjs` 14/14、`v43_checks.mjs` 47/47、`h5_e2e_v43.mjs` E2E ALL PASSED、`v43_small.mjs` SMALL PASSED，errors 均为 0；H5 **339,919 字节 / 332.0 KB**，SHA-256 `80BC1FF1ED7C3E56253AC8ABC65DE27DB6E14F256C98E6D98587EBD4826A733B`；5.0 截图 25 张归档 `deliverables/02_截图/5.0/`，详见 `deliverables/5.0更新说明与验收报告.md`。
@@ -27,7 +27,7 @@
 ## 目录结构
 
 ```
-zheguang-isle/
+Zheguang-Isle/
 ├─ game.js                 # 抖音小游戏入口：require('./js/main.js')
 ├─ game.json               # 小游戏配置（竖屏 portrait、隐藏状态栏）
 ├─ project.config.json     # 项目配置（projectname: zheguang-isle；appid: testAppId 测试号；packOptions.ignore 排除交付物目录）
@@ -63,7 +63,7 @@ zheguang-isle/
 ## 构建与测试
 
 ```powershell
-cd C:\Users\Doro\APP\repository\Douyin-MiniGame\zheguang-isle
+cd C:\Users\Doro\APP\repository\Douyin-MiniGame\Zheguang-Isle
 node test/logic.test.js        # 60 关 + 每日/每周题池 + 16 徽章 + 星门/三色逻辑自测（全部 OK 才继续）
 node tools/bundle_h5.mjs       # 重新生成 dist-h5/index.html
 ```
